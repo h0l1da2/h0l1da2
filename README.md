@@ -24,14 +24,9 @@ BLOG : https://hyuil.tistory.com/<br><br>
    
   <h3>👀 진행한 프로젝트</h3><br>
   <br>
-  <string>일기를 줄 테니 채팅으로 위로해줘(진행중)</string><br> <a href="https://github.com/mme-bot/mme-bot-Backend">mme-bot</a><br>
+  <string>AI 하네스야 고품질을 도와줘</string><br> <a href="https://github.com/h0l1da2/coliday">coliday</a><br>
   <br>
-  <strong>권한 검증 서버</strong><br> <a href="https://github.com/h0l1da2/authorization_server">인증 서버</a><br>
-  <a href="https://github.com/h0l1da2/authorization_redis_server">레디스 통신 서버</a><br>
-  <br><br>
-  <strong>태그 정리 가계부</strong><br> <a href="https://github.com/yomankum-project/backWeb">요만큼</a><br><br>
-  <strong>태그 메모 서비스</strong><br> <a href="https://github.com/h0l1da2/MEMO-RE_BE">MEMO:RE</a><br><br>
-  
+  <strong>테스트 단계에서 간편하게 api 보기</strong><br> <a href="https://github.com/h0l1da2/api-logs">인증 서버</a><br>
   <br><br>
 </div>
 
