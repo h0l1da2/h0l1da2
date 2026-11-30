@@ -24,6 +24,8 @@ BLOG : https://hyuil.tistory.com/<br><br>
    
   <h3>👀 진행한 프로젝트</h3><br>
   <br>
+  <string>동생을 구출하자! 탄막 로그라이크</string><br> <a href="https://onetwocat.holiday-kang.me/">one-two-cat</a><br>
+  <br>
   <string>AI 하네스야 고품질을 도와줘</string><br> <a href="https://github.com/h0l1da2/coliday">coliday</a><br>
   <br>
   <strong>테스트 단계에서 간편하게 api 보기</strong><br> <a href="https://github.com/h0l1da2/api-logs">인증 서버</a><br>
